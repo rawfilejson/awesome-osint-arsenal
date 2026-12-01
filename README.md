@@ -1053,6 +1053,7 @@ bash zphisher.sh
 | **BinCheck** | Bank card BIN lookup | [bincheck.io](https://bincheck.io/) |
 | **Crunchbase** | Company/startup database | [crunchbase.com](https://crunchbase.com/) |
 | **LEI Search** | Legal Entity Identifier lookup | [search.gleif.org](https://search.gleif.org/) |
+| **Truth Signal** | Business legitimacy report from a website address: company register, reviews, domain history, email security, breaches | [truthsignal.com](https://truthsignal.com/) |
 
 ---
 
