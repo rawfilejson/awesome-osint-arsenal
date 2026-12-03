@@ -1053,6 +1053,7 @@ bash zphisher.sh
 | **BinCheck** | Bank card BIN lookup | [bincheck.io](https://bincheck.io/) |
 | **Crunchbase** | Company/startup database | [crunchbase.com](https://crunchbase.com/) |
 | **LEI Search** | Legal Entity Identifier lookup | [search.gleif.org](https://search.gleif.org/) |
+| **Impressum Scraper** | Legal name, VAT ID and register number from the legal notices (Impressum) of company websites in 15 European countries; paid per result | [apify.com/signalkin/impressum-company-data](https://apify.com/signalkin/impressum-company-data?utm_source=github&utm_medium=awesome-list&utm_campaign=reach-awesome-osint-arsenal) |
 
 ---
 
