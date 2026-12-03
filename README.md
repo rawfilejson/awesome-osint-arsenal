@@ -715,6 +715,7 @@ exiftool /path/to/images/
 | **The OSINT Rack** | Ransomware & data leak monitoring | 🟢 Free | [osintrack.com](https://osintrack.com/) |
 | **Pwndb** | Dark web breach database (Tor) | 🟢 Free | Requires Tor Browser |
 | **OsintCat** | Email, username & phone breach lookup — fast results with real data | 🟡 Freemium | [osintcat.net](https://www.osintcat.net/) |
+| **BreachDetect** | Free, no-signup domain check for leaked company logins in stealer logs and breached databases | 🟡 Freemium | [breachdetect.net](https://breachdetect.net/domain-breach-check) |
 
 <details>
 <summary><b>💻 Pwndb — Dark Web Breach Search (requires Tor)</b></summary>
