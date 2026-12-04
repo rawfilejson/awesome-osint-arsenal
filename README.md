@@ -534,6 +534,7 @@ pip install phoneinfoga
 | **LeakIX** | Search engine for exposed services & leaks | [leakix.net](https://leakix.net/) |
 | **dnsx** | Fast multipurpose DNS toolkit | `go install github.com/projectdiscovery/dnsx/cmd/dnsx@latest` |
 | **tlsx** | TLS certificate collection & analysis | `go install github.com/projectdiscovery/tlsx/cmd/tlsx@latest` |
+| **Shodan InternetDB MCP** | Zero-key MCP server for IP open ports, CVEs, CPEs, hostnames, and tags | [GitHub](https://github.com/theluckystrike/shodan-internetdb-ip-intel-mcp) |
 | **shuffledns** | massdns wrapper for subdomain brute/resolve | `go install github.com/projectdiscovery/shuffledns/cmd/shuffledns@latest` |
 | **puredns** | Fast accurate DNS bruteforcing & resolving | `git clone https://github.com/d3mondev/puredns` |
 | **cloud_enum** | Enumerate public AWS/Azure/GCP assets | `git clone https://github.com/initstring/cloud_enum` |
