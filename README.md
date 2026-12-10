@@ -420,6 +420,7 @@ maigret "username" --html
 | **WhatMail** | Email header analysis CLI | `git clone https://github.com/z0m31en7/WhatMail` |
 | **mailto_analyzer** | Email exposure analysis | `pip install mailto-analyzer` |
 | **Infoga** | Email OSINT gathering | `git clone https://github.com/m4ll0k/Infoga` |
+| **FairValid** | Verify authorized user-provided email addresses through web or API; account and credits required | [fairvalid.com](https://fairvalid.com/en/help/api) |
 | **Hunter.io** | Find professional emails | [hunter.io](https://hunter.io/) |
 | **Phonebook.cz** | Email, domain & URL search | [phonebook.cz](https://phonebook.cz/) |
 | **EmailRep** | Email reputation lookup | [emailrep.io](https://emailrep.io/) |
