@@ -356,7 +356,7 @@ Tools installed via `apt`/`pip`/`go install` are already on your `$PATH`.
 | **CheckUserNames** | Check username across multiple platforms | [checkusernames.com](https://checkusernames.com/) |
 | **KnowEm** | Username search on 500+ sites | [knowem.com](https://knowem.com/) |
 | **Instant Username Search** | Real-time username checker | [instantusername.com](https://instantusername.com/) |
-| **Usersearch.org** | Free social network search | [usersearch.org](https://usersearch.org/) |
+| **UserSearch** | Premium OSINT sources, username/email/phone searches and case reports. Some username searches need no account; full access requires an account and premium data is paid. | [usersearch.com](https://usersearch.com/) |
 | **Lullar** | Free people search by email, username, or name across 175+ sites | [com.lullar.com](https://com.lullar.com/) |
 | **tookie-osint** | Username to social accounts across many sites | `git clone https://github.com/Alfredredbird/tookie-osint` |
 | **GitFive** | GitHub account OSINT — emails, keys, activity | `git clone https://github.com/mxrch/GitFive` |
