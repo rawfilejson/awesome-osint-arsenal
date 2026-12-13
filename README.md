@@ -1053,6 +1053,7 @@ bash zphisher.sh
 | **BinCheck** | Bank card BIN lookup | [bincheck.io](https://bincheck.io/) |
 | **Crunchbase** | Company/startup database | [crunchbase.com](https://crunchbase.com/) |
 | **LEI Search** | Legal Entity Identifier lookup | [search.gleif.org](https://search.gleif.org/) |
+| **Proofile** | Automated corporate registry, litigation, lien, and executive OSINT due diligence dossiers | [proofile.ai/diligence](https://proofile.ai/diligence) |
 
 ---
 
