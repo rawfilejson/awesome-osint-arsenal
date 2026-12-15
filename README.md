@@ -1053,6 +1053,7 @@ bash zphisher.sh
 | **BinCheck** | Bank card BIN lookup | [bincheck.io](https://bincheck.io/) |
 | **Crunchbase** | Company/startup database | [crunchbase.com](https://crunchbase.com/) |
 | **LEI Search** | Legal Entity Identifier lookup | [search.gleif.org](https://search.gleif.org/) |
+| **vimplement OFAC Sanctions Checker** | US Treasury OFAC SDN entity and crypto wallet screening with live JSON API | [vimplement-tools.pages.dev/ofac-sanctions-checker](https://vimplement-tools.pages.dev/ofac-sanctions-checker/) |
 
 ---
 
