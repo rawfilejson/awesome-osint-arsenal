@@ -1486,6 +1486,7 @@ python3 cupp.py -i
 | **WhoisXML API** | Domain intelligence | [whoisxmlapi.com](https://whoisxmlapi.com/) |
 | **Criminal IP API** | Threat intelligence | [criminalip.io/developer](https://www.criminalip.io/developer) |
 | **Claude-OSINT** | Paired Claude skills for OSINT recon (90+ modules) | [github.com/elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) |
+| **Vaneform API** | Domain traffic estimates, RDAP/registry facts & audience origin intelligence | [vaneform.com/docs/api](https://vaneform.com/docs/api) |
 
 ---
 
