@@ -900,6 +900,7 @@ proxychains4 curl http://example.onion
 | **Qualys SSL Labs** | Deep SSL/TLS configuration analysis | [ssllabs.com/ssltest](https://www.ssllabs.com/ssltest/) |
 | **ImmuniWeb Security Test** | Free web security & privacy test | [immuniweb.com/websec](https://www.immuniweb.com/websec/) |
 | **Pentest-Tools.com** | Hosted web vulnerability scanners | [pentest-tools.com](https://pentest-tools.com/) |
+| **es-chromium** | Hosted DOM XSS scan of a page you may test | [eyalsec.com/tools/es-chromium](https://eyalsec.com/tools/es-chromium) |
 
 ---
 
