@@ -1050,6 +1050,7 @@ bash zphisher.sh
 | **Orbit** | Bitcoin address investigator | `git clone https://github.com/s0md3v/Orbit` |
 | **Blockchain.com** | Bitcoin explorer | [blockchain.com/explorer](https://blockchain.com/explorer) |
 | **Etherscan** | Ethereum blockchain explorer | [etherscan.io](https://etherscan.io/) |
+| **[Bitpont](https://www.bitpont.com/developers/api-reference/?resource=bridge.tokens#api-explorer)** | Compare chain IDs, addresses and decimals when several tokens share a symbol | [USDC example on Arc](https://www.bitpont.com/api/v1/read/bridge.tokens?chainId=evm:5042&q=USDC) |
 | **BinCheck** | Bank card BIN lookup | [bincheck.io](https://bincheck.io/) |
 | **Crunchbase** | Company/startup database | [crunchbase.com](https://crunchbase.com/) |
 | **LEI Search** | Legal Entity Identifier lookup | [search.gleif.org](https://search.gleif.org/) |
