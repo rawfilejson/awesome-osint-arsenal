@@ -1070,6 +1070,7 @@ bash zphisher.sh
 | **Who Owns What** | NYC landlord portfolio lookup | [whoownswhat.justfix.org](https://whoownswhat.justfix.org/en/) |
 | **FOIA.gov** | Freedom of Information Act portal | [foia.gov](https://foia.gov/) |
 | **Court Listener** | Free US court opinion search | [courtlistener.com](https://courtlistener.com/) |
+| **ParcelPermit** | US municipal building permits, zoning, and contractor history across 20 metros | [parcelpermit.com](https://parcelpermit.com/) |
 
 ---
 
