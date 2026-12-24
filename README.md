@@ -601,6 +601,7 @@ cat live_subs.txt | eyewitness --web -d screenshots/
 | **Yandex Images** | Best reverse image search for faces/places | [yandex.com/images](https://yandex.com/images) |
 | **ExifTool** | Image/document metadata extraction | `apt install libimage-exiftool-perl` |
 | **FOCA** | Metadata extraction from documents | [github.com/ElevenPaths/FOCA](https://github.com/ElevenPaths/FOCA) |
+| **Priviy Metadata Viewer** | In-browser EXIF/GPS viewer and stripper, no upload | [priviy.com/en/metadata-viewer](https://www.priviy.com/en/metadata-viewer) |
 | **InVID** | Video verification toolkit | [invid-project.eu](https://www.invid-project.eu/) |
 | **FotoForensics** | Image forensic analysis (ELA) | [fotoforensics.com](https://fotoforensics.com/) |
 | **Fake Image Detector** | AI-based fake image detection | [fakeimagedetector.com](https://www.fakeimagedetector.com/) |
