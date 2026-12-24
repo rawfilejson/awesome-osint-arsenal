@@ -1090,6 +1090,7 @@ bash zphisher.sh
 | **ExifTool** | Complete metadata extraction | `apt install libimage-exiftool-perl` |
 | **Metagoofil** | Document metadata harvester | `pip install metagoofil` |
 | **CyberChef** | Data analysis swiss army knife | [gchq.github.io/CyberChef](https://gchq.github.io/CyberChef) |
+| **Sophon PDF Redaction Checker** | Zero-upload browser & CLI audit for fake black-box PDF redactions, DocInfo/XMP metadata & incremental saves (MIT) | [sophon-llc.github.io/office-pdf-local-fidelity-benchmark](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) |
 | **Scalpel** | File carving tool | `apt install scalpel` |
 
 ---
