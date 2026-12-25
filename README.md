@@ -1486,6 +1486,7 @@ python3 cupp.py -i
 | **WhoisXML API** | Domain intelligence | [whoisxmlapi.com](https://whoisxmlapi.com/) |
 | **Criminal IP API** | Threat intelligence | [criminalip.io/developer](https://www.criminalip.io/developer) |
 | **Claude-OSINT** | Paired Claude skills for OSINT recon (90+ modules) | [github.com/elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) |
+| **FinHot API** | Free, no-API-key read-only bilingual (EN/ZH) financial news & market intelligence REST API, RSS, and remote MCP server (7 tools) | [finhot.wangdada8208.xyz/en/agent](https://finhot.wangdada8208.xyz/en/agent) |
 
 ---
 
