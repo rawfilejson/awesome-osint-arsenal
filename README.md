@@ -475,6 +475,7 @@ h8mail -t emails.txt
 | **National Cellular Directory** | Phone owner lookup | [nationalcellulardirectory.com](https://www.nationalcellulardirectory.com/) |
 | **TelPoisk** | Russian phone directory | [telpoisk.com](https://telpoisk.com/) |
 | **NumLookup** | Free reverse phone lookup | [numlookup.com](https://www.numlookup.com/) |
+| **WhoseNo** | Reverse phone lookup with user-submitted spam and scam reports | [whoseno.com](https://www.whoseno.com/) |
 | **Hlr-Lookups** | HLR phone number lookup | [hlr-lookups.com](https://www.hlr-lookups.com/) |
 | **email2phonenumber** | Deduce a phone number from an email via reset hints | `git clone https://github.com/martinvigo/email2phonenumber` |
 | **PhoneSploit** | ADB-based phone exploitation | `git clone https://github.com/aerosol-can/PhoneSploit` |
