@@ -611,6 +611,7 @@ cat live_subs.txt | eyewitness --web -d screenshots/
 | **Hive Moderation** | AI content detection | [hivemoderation.com](https://hivemoderation.com/) |
 | **Illuminarty** | AI image detection | [illuminarty.ai](https://illuminarty.ai/) |
 | **yt-dlp** | Download video/audio from 1000+ sites | `pip install yt-dlp` |
+| **NoSub** | Free no-signup browser player for available Twitch & Kick VODs/clips with synced chat + VOD checker & M3U8 inspector | [nosubapp.com](https://nosubapp.com/) |
 
 <details>
 <summary><b>💻 ExifTool — Install & Usage</b></summary>
