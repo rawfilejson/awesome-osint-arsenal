@@ -981,6 +981,7 @@ bash zphisher.sh
 | **Netcat** | The TCP/IP swiss army knife | `apt install netcat-openbsd` |
 | **tcpdump** | Command-line packet analyzer | `apt install tcpdump` |
 | **mitmproxy** | Interactive HTTPS intercepting proxy | `pip install mitmproxy` |
+| **PcapDecoder** | Free browser-based PCAP/PCAPNG analyzer, parses locally without uploading | [pcapdecoder.com](https://pcapdecoder.com/online-pcap-analyzer/) |
 
 ---
 
