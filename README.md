@@ -2054,6 +2054,7 @@ sudo git clone https://github.com/RedSiege/EyeWitness
 | **[Offshore Leaks Database](https://offshoreleaks.icij.org)** | Panama/Pandora/Paradise Papers searchable database | [offshoreleaks.icij.org](https://offshoreleaks.icij.org) |
 | **[OnionLand Search](https://onionlandsearchengine.com)** | Search engine for dark-web content | [onionlandsearchengine.com](https://onionlandsearchengine.com) |
 | **[Open-Source Intelligence (Reverse Image)](https://oosint.com)** | Yandex/Bing/TinEye combined reverse-image search | [oosint.com](https://oosint.com) |
+| **[Open Blockchain AML Data](https://github.com/randomfish-svg/Open-Blockchain-AML-Data)** | SQLite snapshots of wallet labels by network, including inferred Bitcoin clusters | [GitHub releases](https://github.com/randomfish-svg/Open-Blockchain-AML-Data/releases) |
 | **[OpenCellID](https://opencellid.org)** | Largest public database of cell-tower IDs | [opencellid.org](https://opencellid.org) |
 | **opencorporates-cli** | Command-line client for OpenCorporates API | `pip3 install opencorporates` |
 | **[OpenPhish](https://openphish.com)** | Live phishing URL feed | [openphish.com](https://openphish.com) |
