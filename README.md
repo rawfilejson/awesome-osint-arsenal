@@ -522,6 +522,7 @@ pip install phoneinfoga
 | **Masscan** | Fastest internet port scanner | `apt install masscan` |
 | **WHOIS.com** | WHOIS domain lookup | [whois.com](https://www.whois.com/) |
 | **ViewDNS** | Multiple DNS tools | [viewdns.info](https://viewdns.info/) |
+| **Whoisfreaks** | WHOIS history, reverse WHOIS & DNS history lookups | [whoisfreaks.com](https://whoisfreaks.com/tools/whois/history/lookup) |
 | **DNSDumpster** | DNS reconnaissance & mapping | [dnsdumpster.com](https://dnsdumpster.com/) |
 | **Robtex** | DNS lookup visualization | [robtex.com](https://robtex.com/) |
 | **ARIN WHOIS** | IP registration database | [whois.arin.net](https://whois.arin.net/) |
