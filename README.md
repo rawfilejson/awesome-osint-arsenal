@@ -424,6 +424,7 @@ maigret "username" --html
 | **Phonebook.cz** | Email, domain & URL search | [phonebook.cz](https://phonebook.cz/) |
 | **EmailRep** | Email reputation lookup | [emailrep.io](https://emailrep.io/) |
 | **Epieos** | Get info linked to email | [epieos.com](https://epieos.com/) |
+| **TraceFind** | Find accounts, breaches and the linked Google account of an email (freemium) | [tracefind.info/email](https://tracefind.info/email) |
 | **GetNotify** | Email open tracking + geolocation | [getnotify.com](https://getnotify.com/) |
 | **Snov.io** | Email finder & verifier | [snov.io](https://snov.io/) |
 | **MXToolbox** | Email header analysis & DNS checks | [mxtoolbox.com](https://mxtoolbox.com/) |
